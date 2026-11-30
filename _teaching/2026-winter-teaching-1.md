@@ -88,24 +88,20 @@ Odpowiedzi proszę przesłać mailem :)
 
 Link do strony [Gephi](https://gephi.org/desktop/).
 
-<!---
-Link do [dokumentu z zadaniem](https://ujchmura-my.sharepoint.com/:w:/g/personal/aleksandra_rykowska_doctoral_uj_edu_pl/IQBS7BxiWabGSYq461CQ6Cy5AcZWuN-EZWeOOJenQ3QMhEw?e=KkiLqa)
-
-
 **Zadanie dla osób, które mają więcej niż 2 nieobecności:**
 
 ```
 Proszę zainstalować Gephi i wykonać wykresy dla korpusów:
 - Klasyka polska
 - Francuzi po polsku
-- Dramaty polskie (tutaj według dodatkowego polecenia z dokumentu podlinkowanego wyżej)
-Wykresy proszę przesłać mailem :)
+- Dramaty polskie (tutaj według dodatkowego polecenia z dokumentu Ćwiczenie_2, który znajduje się w Państwa folderze na Teams)
+Proszę o informację mailową, że wykonane ćwiczenia znajdują się w folderze na Teams :)
 ```
 
 2025-12-04 Rolling stylometry
 =====
 
-<a href="/files/0412CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
+<a href="/files/301126CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
 
 **Zadanie dla osób, które mają więcej niż 2 nieobecności:**
 
@@ -114,7 +110,7 @@ Proszę wykonać analizy za pomocą funkcji `rolling.classify()` z użyciem `trz
 - Proszę mailowo przesłać trzy wykresy a analizy korpusu `Dickens and Collins`
 - Proszę zaproponować inny tekst, który Państwo znają, który można zanalizować za pomocą wskazanej metody.
 ```
-
+<!---
 2025-12-08 Budowanie własnego korpusu
 =====
 
