@@ -101,7 +101,7 @@ Proszę o informację mailową, że wykonane ćwiczenia znajdują się w folderz
 2025-12-04 Rolling stylometry
 =====
 
-<a href="/files/301126CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
+<a href="/files/301126_CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
 
 **Zadanie dla osób, które mają więcej niż 2 nieobecności:**
 
