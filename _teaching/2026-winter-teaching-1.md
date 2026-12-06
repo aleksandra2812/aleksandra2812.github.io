@@ -98,7 +98,7 @@ Proszę zainstalować Gephi i wykonać wykresy dla korpusów:
 Proszę o informację mailową, że wykonane ćwiczenia znajdują się w folderze na Teams :)
 ```
 
-2025-12-04 Rolling stylometry
+2025-11-30 Rolling stylometry
 =====
 
 <a href="/files/301126_CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
@@ -107,15 +107,25 @@ Proszę o informację mailową, że wykonane ćwiczenia znajdują się w folderz
 
 ```
 Proszę wykonać analizy za pomocą funkcji `rolling.classify()` z użyciem `trzech różnych metod`. 
-- Proszę mailowo przesłać trzy wykresy a analizy korpusu `Dickens and Collins`
+- Proszę mailowo przesłać trzy wykresy z analizy korpusu `Dickens and Collins`
 - Proszę zaproponować inny tekst, który Państwo znają, który można zanalizować za pomocą wskazanej metody.
 ```
-<!---
-2025-12-08 Budowanie własnego korpusu
+
+2025-12-07 Budowanie własnego korpusu
 =====
 
-<a href="/files/0812CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
+<a href="/files/071226_CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
 
+**Zadanie dla osób, które mają więcej niż 2 nieobecności:**
+
+```
+- Proszę napisać, czym różni się korpus równoległy od korpusu porównawczego.
+- Proszę opisać typy korpusów tworzonych ze względu na czas powstania tekstów.
+- Proszę rozpisać kluczowe informacje dot. korpusu, który będą Państwo tworzyć na potrzeby projektu według w oparciu o checklistę zaproponowaną przez Zanettina.
+- Proszę wypisać strony, z których będą mogli Państwo pobrać teksty do własnego korpusu.
+```
+
+<!---
 2026-01-08 Porady dot. prezentacji i hands-on session
 =====
 
@@ -138,7 +148,7 @@ Proszę mailowo przesłać:
 - link do strony korpusu diachronicznego języka polskiego
 - link do strony słownika, w którym znajdziemy zarejestrowane i omówione wyrazy staropolskie
 - nazwy 5 różnych narzędzi udostępnianych przez konsorcjum CLARIN-PL, które mogą być potrzebne w pracy przekładoznawcy i/lub tłumacza i podać wyjaśnienie
-- wyjaśnienie, czym różnią się Korpusomat, Ant-conc oraz Sketch Enginec
+- wyjaśnienie, czym różnią się Korpusomat, Ant-conc oraz Sketch Engine
 ```
 
 **Przypominam też, że aby zaliczyć przedmiot należy:**
