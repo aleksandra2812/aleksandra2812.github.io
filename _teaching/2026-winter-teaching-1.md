@@ -114,7 +114,7 @@ Proszę wykonać analizy za pomocą funkcji `rolling.classify()` z użyciem `trz
 2025-12-07 Budowanie własnego korpusu
 =====
 
-<a href="/files/071226_CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
+<a href="/files/071226_CyfroweNarzedzia_compressed.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
 
 **Zadanie dla osób, które mają więcej niż 2 nieobecności:**
 
