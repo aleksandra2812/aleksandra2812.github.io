@@ -116,6 +116,8 @@ Proszę wykonać analizy za pomocą funkcji `rolling.classify()` z użyciem `trz
 
 <a href="/files/071226_CyfroweNarzedzia_compressed.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
 
+<a href="/files/CyfroweNarzedzia_projektZaliczeniowy.pdf" target="_blank">Kilka slajdów o strukturze prezentacji zaliczeniowej</a>
+
 **Zadanie dla osób, które mają więcej niż 2 nieobecności:**
 
 ```
