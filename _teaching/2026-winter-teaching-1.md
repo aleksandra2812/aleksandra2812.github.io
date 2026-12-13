@@ -126,7 +126,7 @@ Proszę wykonać analizy za pomocą funkcji `rolling.classify()` z użyciem `trz
 ```
 
 
-2026-01-08 Inne narzędzia cyfrowe przydatne w pracy filologa
+2026-12-14 Inne narzędzia cyfrowe przydatne w pracy filologa
 =====
 
 <a href="/files/CyfroweNarzedzia_projektZaliczeniowy.pdf" target="_blank">Kilka slajdów o strukturze prezentacji zaliczeniowej</a>
