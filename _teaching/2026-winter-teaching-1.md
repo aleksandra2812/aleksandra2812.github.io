@@ -116,8 +116,6 @@ Proszę wykonać analizy za pomocą funkcji `rolling.classify()` z użyciem `trz
 
 <a href="/files/071226_CyfroweNarzedzia_compressed.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
 
-<a href="/files/CyfroweNarzedzia_projektZaliczeniowy.pdf" target="_blank">Kilka slajdów o strukturze prezentacji zaliczeniowej</a>
-
 **Zadanie dla osób, które mają więcej niż 2 nieobecności:**
 
 ```
@@ -128,9 +126,10 @@ Proszę wykonać analizy za pomocą funkcji `rolling.classify()` z użyciem `trz
 ```
 
 
-2026-01-08 Porady dot. prezentacji i hands-on session
+2026-01-08 Inne narzędzia cyfrowe przydatne w pracy filologa
 =====
 
+<a href="/files/CyfroweNarzedzia_projektZaliczeniowy.pdf" target="_blank">Kilka slajdów o strukturze prezentacji zaliczeniowej</a>
 <a href="/files/141226_CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
 
 **Zadanie dla osób, które mają więcej niż 2 nieobecności:**
