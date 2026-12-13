@@ -127,18 +127,22 @@ Proszę wykonać analizy za pomocą funkcji `rolling.classify()` z użyciem `trz
 - Proszę wypisać strony, z których będą mogli Państwo pobrać teksty do własnego korpusu.
 ```
 
-<!---
+
 2026-01-08 Porady dot. prezentacji i hands-on session
 =====
 
-<a href="/files/0801Cyfrowe.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
+<a href="/files/141226_CyfroweNarzedzia.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
 
 **Zadanie dla osób, które mają więcej niż 2 nieobecności:**
 
 ```
-Proszę poprawić 2 wykresy z Gephi, które robiliśmy w czasie zajęć tak, aby były w całości pokolorowane, bez szarych połączeń
+- Proszę wygenerować i zapisać w Gephi sieć relacji bohaterów _Romea i Julii_ Szekspira.
+- Proszę zanotować jeden z wierszy Leśmiana z użyciem narzędzia CATMA (w celu uzyskania dostępu i dowiedzenia się, który wiersz anotować, proszę o wiadomość na Teams/email).
+- Proszę wgrać do Voyant Tools wybrany tekst (znajdujący się w wolnym dostępie) i przesłań zrzut ekranu wykorzystanych do analizy narzędzi.
+- Proszę porównać, czym różnią się Korpusomat, Ant-conc oraz Sketch Engine
 ```
 
+<!---
 2026-01-12 Prezentacje studenckie, inne narzędzia cyfrowe
 =====
 <a href="/files/1201Cyfrowe.pdf" target="_blank">Prezentacja z zajęć do przejrzenia/pobrania</a>
